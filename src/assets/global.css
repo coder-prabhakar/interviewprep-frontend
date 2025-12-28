@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --white: #ffffff;
+    --gray: #484848;
+    --black: #000;
+    --blue: #3B71F7;
+    --blue-black: #000f35;
+    --primary-gradient: linear-gradient(90deg, #00B39B 0%, #3B71F7 100%); 
+    
+    --bg-hero-section: var(--color-white);
+    --bg-features-section: #eeeeee;
+
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--color-white);
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.main-button {
+    font-family: "Nunito", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1536px;
+    margin: 0 auto;
+    padding: 4rem clamp(1rem, 3.5vw, 3rem) !important;
+}
+
+.gradient-text {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: cover;
+    color: transparent;
+}
