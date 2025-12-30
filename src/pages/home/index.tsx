@@ -1,6 +1,14 @@
+import Header from "@/layouts/Header";
+import Hero from "./Hero";
+
 function Home() {
     return (
-        <h1>This is Home Page</h1>
+        <>
+            <Header />
+            <main className="main-content home">
+                <Hero />
+            </main>
+        </>
     )
 };
 
