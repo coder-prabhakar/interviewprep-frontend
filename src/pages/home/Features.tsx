@@ -4,7 +4,7 @@ import cardsData from '../../data/features-cards-data.json';
 
 function Features() {
     return (
-        <section id="features" className="features">
+        <section id="features" className="features-section">
             <div className="container">
                 <div className="section-title-wrapper">
                     <span className="horizontal-line left"></span>

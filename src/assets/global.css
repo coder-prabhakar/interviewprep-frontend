@@ -195,7 +195,7 @@ footer {
 
 
 /*---------- Features ----------*/
-.home .features {
+.home .features-section {
     background: var(--bg-features-section);
 
     .container .features-cards-wrapper {
