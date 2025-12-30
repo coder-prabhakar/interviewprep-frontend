@@ -1,5 +1,6 @@
 import Header from "@/layouts/Header";
 import Hero from "./Hero";
+import Features from "./Features";
 
 function Home() {
     return (
@@ -7,6 +8,7 @@ function Home() {
             <Header />
             <main className="main-content home">
                 <Hero />
+                <Features />
             </main>
         </>
     )

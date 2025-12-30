@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Practice Questions",
+        "description": "Before giving a mock interview, review and practice the interview questions that top companies frequently ask for frontend roles.",
+        "url": "/"
+    },
+    {
+        "title": "Interview with AI",
+        "description": "Take AI-powered mock interviews for frontend roles, reduce interview fear, and improve your answers with instant feedback.",
+        "url": "/"
+    },
+    {
+        "title": "Interview with Expertise",
+        "description": "Attend real interview sessions with industry experts and understand the actual hiring expectations for frontend roles.",
+        "url": "/"
+    }
+]
