@@ -116,6 +116,20 @@ header .container {
 }
 
 
+/*---------- Footer ----------*/
+footer {
+    font-size: var(--font-size-sm);
+    color: var(--gray);
+    background-color: var(--white);
+
+    & .container {
+        padding-block: 32px !important;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+
 /*---------- Hero ----------*/
 .home .hero-section {
     min-height: calc(100dvh - 6rem);
