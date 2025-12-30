@@ -1,6 +1,18 @@
+import Header from "@/layouts/Header";
+import Hero from "./Hero";
+import Features from "./Features";
+import Footer from "@/layouts/Footer";
+
 function Home() {
     return (
-        <h1>This is Home Page</h1>
+        <>
+            <Header />
+            <main className="main-content home">
+                <Hero />
+                <Features />
+            </main>
+            <Footer />
+        </>
     )
 };
 
